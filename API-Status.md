@@ -4,14 +4,14 @@ API Status Checking Methods
 =========
 Available Methods
 -------------
-- [[Get Job Status|https://github.com/kjlevitz/datamonkey-js/wiki/API-Status#get-job-status]]
+- [[Get Job Status|https://github.com/veg/datamonkey-js/wiki/API-Status#get-job-status]]
 
-- [[Get API Key Status|https://github.com/kjlevitz/datamonkey-js/wiki/API-Status#get-api-key-status]]
+- [[Get API Key Status|https://github.com/veg/datamonkey-js/wiki/API-Status#get-api-key-status]]
 
 Get Job Status
 ------------
 
-- _Request URL: http://dev.datamonkey.org/api/v1/status_
+- _Request URL: http://datamonkey.org/api/v1/status_
 
 Example Code:
 
@@ -80,7 +80,7 @@ Example Reply:
 Get API Key Status
 ------------
 
-- _Request URL: http://dev.datamonkey.org/api/v1/keyinfo_
+- _Request URL: http://datamonkey.org/api/v1/keyinfo_
 
 Example Code:
 
