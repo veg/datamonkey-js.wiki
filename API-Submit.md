@@ -4,9 +4,9 @@ API Job Submission
 =========
 - _**All jobs require an API key for submission.**_
 
-- _[[Click here to get an API key|http://dev.datamonkey.org/apiKey]]_
+- _[[Click here to get an API key|http://datamonkey.org/apiKey]]_
 
-- _Request URL: http://dev.datamonkey.org/api/v1/submit_
+- _Request URL: http://datamonkey.org/api/v1/submit_
 
 - For assistance in annotating NWK tree please see: [PhyloTree.Hyphy](http://phylotree.hyphy.org/)
 
@@ -20,27 +20,27 @@ Response: JSON
 
 Supported Methods
 ------------
-- [[aBSREL|https://github.com/kjlevitz/datamonkey-js/wiki/API-Submit#absrel]]
+- [[aBSREL|https://github.com/veg/datamonkey-js/wiki/API-Submit#absrel]]
 
-- [[BGM|https://github.com/kjlevitz/datamonkey-js/wiki/API-Submit#bgm]]
+- [[BGM|https://github.com/veg/datamonkey-js/wiki/API-Submit#bgm]]
 
-- [[BUSTED|https://github.com/kjlevitz/datamonkey-js/wiki/API-Submit#busted]]
+- [[BUSTED|https://github.com/veg/datamonkey-js/wiki/API-Submit#busted]]
 
-- [[CONTRAST-FEL|https://github.com/kjlevitz/datamonkey-js/wiki/API-Submit#contrast-fel]]
+- [[CONTRAST-FEL|https://github.com/veg/datamonkey-js/wiki/API-Submit#contrast-fel]]
 
-- [[FADE|https://github.com/kjlevitz/datamonkey-js/wiki/API-Submit#fade]]
+- [[FADE|https://github.com/veg/datamonkey-js/wiki/API-Submit#fade]]
 
-- [[FUBAR|https://github.com/kjlevitz/datamonkey-js/wiki/API-Submit#fubar]]
+- [[FUBAR|https://github.com/veg/datamonkey-js/wiki/API-Submit#fubar]]
 
-- [[GARD|https://github.com/kjlevitz/datamonkey-js/wiki/API-Submit#gard]]
+- [[GARD|https://github.com/veg/datamonkey-js/wiki/API-Submit#gard]]
 
-- [[MULTIHIT|https://github.com/kjlevitz/datamonkey-js/wiki/API-Submit#multihit]]
+- [[MULTIHIT|https://github.com/veg/datamonkey-js/wiki/API-Submit#multihit]]
 
-- [[MEME|https://github.com/kjlevitz/datamonkey-js/wiki/API-Submit#meme]]
+- [[MEME|https://github.com/veg/datamonkey-js/wiki/API-Submit#meme]]
 
-- [[RELAX|https://github.com/kjlevitz/datamonkey-js/wiki/API-Submit#relax]]
+- [[RELAX|https://github.com/veg/datamonkey-js/wiki/API-Submit#relax]]
 
-- [[SLAC|https://github.com/kjlevitz/datamonkey-js/wiki/API-Submit#slac]]
+- [[SLAC|https://github.com/veg/datamonkey-js/wiki/API-Submit#slac]]
 
 Example Code
 ------------
