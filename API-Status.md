@@ -131,7 +131,7 @@ Response: JSON
 Example Body:
 ```
 {
-  "api_id": "Your API Key"
+  "api_key": "Your API Key"
 }
 ```
 
